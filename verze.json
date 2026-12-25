@@ -1,13 +1,14 @@
 {
- "v": 4,
+ "v": 5,
  "obal": 2,
- "sha256": "0861fb48578baab26c84b918756dea672258db40a0f23f028da62c750999e765",
+ "sha256": "b7e2a27161443e68e647aa0c50e7584cf3508331d13af20d2e602f60581c1759",
  "odkaz": "https://github.com/WinterCZE/stanice-divocina/releases/latest",
  "novinky": [
-  "Každý hráč má svůj batoh, nářadí, dovednosti a přátele, společné jsou peníze a stanice",
-  "Věci jdou pustit na zem klávesou G nebo myší a může je sebrat kamarád",
-  "Každý má v domku svoji postel a ráno vidí přehled dne",
-  "Rady ukazují, kolik už máš nasbíráno, a nové věci se představí",
-  "Přikrčení je vidět, truhla už nikoho neuvězní, v menu jde hru ukončit"
+  "U Havla i v Plánu jde sledovat materiál na stavbu, seznam je pak pořád vlevo",
+  "Po poli se dá šlapat a chodí na něj zvěř, plot ji zastaví",
+  "Zvíře z úkolu jde jen za tím, kdo úkol slíbil, a druhý hráč ho u něj vidí",
+  "Při návratu do hry přítele už nemusíš znovu vytvářet postavu",
+  "Na trhu vidí lidi oba hráči a každý může mít svůj stánek",
+  "Opravená cesta pod autem, auto má v zimě sníh a za mrazu jinovatku"
  ]
 }
