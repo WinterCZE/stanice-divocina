@@ -1,9 +1,13 @@
 {
- "v": 3,
+ "v": 4,
  "obal": 2,
- "sha256": "cc160aea7f45b12cb4b8906a5c7404c385116d508b3449832677e482b77f7d9e",
+ "sha256": "0861fb48578baab26c84b918756dea672258db40a0f23f028da62c750999e765",
  "odkaz": "https://github.com/WinterCZE/stanice-divocina/releases/latest",
  "novinky": [
-  "První verze s automatickými aktualizacemi"
+  "Každý hráč má svůj batoh, nářadí, dovednosti a přátele, společné jsou peníze a stanice",
+  "Věci jdou pustit na zem klávesou G nebo myší a může je sebrat kamarád",
+  "Každý má v domku svoji postel a ráno vidí přehled dne",
+  "Rady ukazují, kolik už máš nasbíráno, a nové věci se představí",
+  "Přikrčení je vidět, truhla už nikoho neuvězní, v menu jde hru ukončit"
  ]
 }
