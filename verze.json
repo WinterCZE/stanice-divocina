@@ -1,16 +1,10 @@
 {
- "v": 6,
+ "v": 7,
  "obal": 2,
- "sha256": "76ca48be2f0e8b9b1b4d46f0db4df91b1d481647dd69ea9d5bd714cb37bafe56",
+ "sha256": "0075907c611f137706f3f9d3f0f02527dcd5517dc4b009bb4976e2032d9146f9",
  "odkaz": "https://github.com/WinterCZE/stanice-divocina/releases/latest",
  "novinky": [
-  "Vesnice jde celá přestavět: domy ve dvou stupních, náves s kašnou a slavnost na konec",
-  "Nové rybaření: nahození, souboj s rybou, stíny na hladině a chytání dírou v ledu",
-  "Každá ryba je v batohu zvlášť, můžeš ji prodat, zkrmit, nebo pustit zpátky",
-  "Starý jez pod mlýnem: postav rybí přechod, počítej tah ryb a čekej na perlorodky",
-  "Akvárium na stanici, kde plavou ryby, které sám ulovíš",
-  "Od druhého roku je každý rok jiný: suchý, myší, hojný, mokrý, tuhá zima nebo mláďata",
-  "Kronika stanice, kmotři zvířat a velké cíle, které se staví po částech",
-  "Děti ve škole mluví o něčem jiném než venku a zvuky jsou vyrovnané"
+  "Tlačítko „Něco je špatně“ v Menu, nebo klávesa F8: uloží obrázek, hru a popis chyby do jednoho souboru",
+  "V nastavení je jasněji napsané, kdy se zapne celá obrazovka"
  ]
 }
