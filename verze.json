@@ -1,15 +1,20 @@
 {
- "v": 8,
+ "v": 9,
  "obal": 2,
- "sha256": "393307d6ccf36477b3d3a450d9fa3f2b50b6485d0aea62013e168b102e8163f1",
+ "sha256": "3d767b5a8e50da46b926f1332e839057413f9c2c5a44f3d7e699cf6244a47b60",
  "odkaz": "https://github.com/WinterCZE/stanice-divocina/releases/latest",
  "novinky": [
-  "Nový začátek hry: Jana klepe na dveře a první ježek je hned první úkol",
-  "Jižní hvozd je skoro dvakrát větší, s novými cestami, tůněmi a víc houbami",
-  "Vypuštěná zvířata si najdou domov v lese a některá odejdou do lesů za údolím",
-  "Čipy a čtečky: na mapě uvidíš, kudy zvířata chodí, a poznáš, když se některé odmlčí",
-  "Po příběhu s Vítem se ve hvozdu objeví tábory pytláků. Vystopuj je a rozeber",
-  "Zapomenutá ohniště: najdi je podle kouře dřív, než chytne les",
-  "Nové nemoci: blechy a podezření na vzteklinu"
- ]
+  "Na výjezd dodávkou můžete jet ve dvou, druhý dostane pozvánku",
+  "Telefon zvoní oběma, vzkazy a plácnutí fungují zblízka",
+  "Brusné kolo: šlapeš na pedál a nakláníš ostří",
+  "25 úrovní s pomalejším postupem, písek se kope u vody, déšť zalévá pole",
+  "Povodeň: zvířata jsou v opravdové vodě a záchrana je těžší",
+  "Oblečení jde darovat, dát do truhly i položit na zem",
+  "Nový plot s brankou, pole, vor, plán stanice, pracovní stůl i mlýn u netopýrů",
+  "Opraveno: klávesa Esc už nezmenší okno, zebry se nevrací na začátek a další chyby z hlášení"
+ ],
+ "program": {
+  "v": 2,
+  "sha256": "d5cc2131e3afb08f040d9e31b51b0c2efcdaa7db7c5983ae1e6807ce1a342d77"
+ }
 }
