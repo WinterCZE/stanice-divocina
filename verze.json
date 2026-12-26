@@ -1,10 +1,15 @@
 {
- "v": 7,
+ "v": 8,
  "obal": 2,
- "sha256": "0075907c611f137706f3f9d3f0f02527dcd5517dc4b009bb4976e2032d9146f9",
+ "sha256": "393307d6ccf36477b3d3a450d9fa3f2b50b6485d0aea62013e168b102e8163f1",
  "odkaz": "https://github.com/WinterCZE/stanice-divocina/releases/latest",
  "novinky": [
-  "Tlačítko „Něco je špatně“ v Menu, nebo klávesa F8: uloží obrázek, hru a popis chyby do jednoho souboru",
-  "V nastavení je jasněji napsané, kdy se zapne celá obrazovka"
+  "Nový začátek hry: Jana klepe na dveře a první ježek je hned první úkol",
+  "Jižní hvozd je skoro dvakrát větší, s novými cestami, tůněmi a víc houbami",
+  "Vypuštěná zvířata si najdou domov v lese a některá odejdou do lesů za údolím",
+  "Čipy a čtečky: na mapě uvidíš, kudy zvířata chodí, a poznáš, když se některé odmlčí",
+  "Po příběhu s Vítem se ve hvozdu objeví tábory pytláků. Vystopuj je a rozeber",
+  "Zapomenutá ohniště: najdi je podle kouře dřív, než chytne les",
+  "Nové nemoci: blechy a podezření na vzteklinu"
  ]
 }
