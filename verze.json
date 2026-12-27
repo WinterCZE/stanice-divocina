@@ -1,17 +1,16 @@
 {
- "v": 12,
+ "v": 13,
  "obal": 2,
- "sha256": "637e84618fe9670ab81ac710d6611fa03439f26bea81b3ab40d125c6ee28ccd3",
+ "sha256": "c46796035f2838d4cfeb6163594dd05d14fbfe414448079f2c23ddf2ad32ed00",
  "odkaz": "https://github.com/WinterCZE/stanice-divocina/releases/latest",
  "novinky": [
-  "Zvířata mají osobnosti: chovají se podle povahy, spřátelí se spolu a některá si vás oblíbí",
-  "Těžce nemocná zvířata bojují o život. Nové místo: Mýtina za duhovým mostem s vlastní hudbou",
-  "Těžká rozhodnutí: lidé u stanice čekají na odpověď a následky přijdou až později",
-  "Klidné chvíle: posaďte se na hezkém místě a zvířata přijdou sama",
-  "Nová hra začíná pozvolna: každou novou věc vám ukáže člověk, který ji dělá",
-  "Ranní zpráva ukáže tři nejdůležitější věci, zbytek je pod tlačítkem",
-  "Ve dvou mají oba víc společného: scény, rady, ranní suroviny i narozeniny",
-  "Hra vás oslovuje podle postavy a prvního ježka jde vždy zvednout"
+  "Želízka po lese: líčí je pytláci, dokud mají tábor. Kdo šlápne, uvízne a musí rychle mačkat E",
+  "Ve dvou můžete kamarádovi z želízka pomoct ven",
+  "Pozor na lesklý kov v listí. Při plížení želízko nesklapne a klackem ho zneškodníte",
+  "Nový tábor pytláků, klec, oka i Vítova bouda",
+  "Nové nory, hnízda, pelechy, bobří hrad a hráz, všechno i v zimní podobě",
+  "Hezčí krmelec, krmítko a ptačí budky",
+  "Oprava: past na myši už nezasekne úkol se želízky a jde nastražit i potom"
  ],
  "program": {
   "v": 2,
