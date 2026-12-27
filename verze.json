@@ -1,16 +1,17 @@
 {
- "v": 11,
+ "v": 12,
  "obal": 2,
- "sha256": "cd656b4b41d904c16f598fc14a4695245a14bf96492dcf86f3c04e3105cb37eb",
+ "sha256": "637e84618fe9670ab81ac710d6611fa03439f26bea81b3ab40d125c6ee28ccd3",
  "odkaz": "https://github.com/WinterCZE/stanice-divocina/releases/latest",
  "novinky": [
-  "Hvězdárna a noční hry mají novou grafiku: zrcadlo, souhvězdí, kometa, padající hvězdy, uši rysa",
-  "Překreslené potápění, okénko u jezu, šití balonu a lis na květiny",
-  "Kapela, sobotní trh, sněhulák a předvádění pomůcky mají nové pozadí podle ročního období",
-  "Mlýn už není prázdný: mlýnský kámen, trámy, žebřík a pytle s moukou",
-  "Kolem malých místností je místo tmy vidět okolí",
-  "Všechny ukazatele ve hrách vypadají stejně a jsou lépe čitelné",
-  "Trh a čištění zrcadla běží plynuleji"
+  "Zvířata mají osobnosti: chovají se podle povahy, spřátelí se spolu a některá si vás oblíbí",
+  "Těžce nemocná zvířata bojují o život. Nové místo: Mýtina za duhovým mostem s vlastní hudbou",
+  "Těžká rozhodnutí: lidé u stanice čekají na odpověď a následky přijdou až později",
+  "Klidné chvíle: posaďte se na hezkém místě a zvířata přijdou sama",
+  "Nová hra začíná pozvolna: každou novou věc vám ukáže člověk, který ji dělá",
+  "Ranní zpráva ukáže tři nejdůležitější věci, zbytek je pod tlačítkem",
+  "Ve dvou mají oba víc společného: scény, rady, ranní suroviny i narozeniny",
+  "Hra vás oslovuje podle postavy a prvního ježka jde vždy zvednout"
  ],
  "program": {
   "v": 2,
