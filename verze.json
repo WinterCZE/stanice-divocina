@@ -1,16 +1,16 @@
 {
- "v": 10,
+ "v": 11,
  "obal": 2,
- "sha256": "38023f07c3bbc422648d9d02bd1af62726f2231dd7ecb261ab85d7a6fa9d8d77",
+ "sha256": "cd656b4b41d904c16f598fc14a4695245a14bf96492dcf86f3c04e3105cb37eb",
  "odkaz": "https://github.com/WinterCZE/stanice-divocina/releases/latest",
  "novinky": [
-  "Osm nových úkolů na výjezdech: kuna v autě, bobr pod hrází, sova ve stodole a další",
-  "Po dokončení příběhů zoo, přístavu a cirkusu vás zvou na očkování, kontroly a úklid",
-  "Výjezdy se střídají, stejné místo nepřijde dvakrát za sebou",
-  "Dvacet miniher má novou grafiku ve stylu údolí, třeba broušení, vor, žabky nebo sáňky",
-  "Překreslená přehrada, dálnice, statek, cirkus, zoo, silnice i Zlatá tlapa",
-  "Nad horskou chatou stojí obří hora se zasněženým vrcholem",
-  "Hezčí savana, džungle a sever, nové skály v horách"
+  "Hvězdárna a noční hry mají novou grafiku: zrcadlo, souhvězdí, kometa, padající hvězdy, uši rysa",
+  "Překreslené potápění, okénko u jezu, šití balonu a lis na květiny",
+  "Kapela, sobotní trh, sněhulák a předvádění pomůcky mají nové pozadí podle ročního období",
+  "Mlýn už není prázdný: mlýnský kámen, trámy, žebřík a pytle s moukou",
+  "Kolem malých místností je místo tmy vidět okolí",
+  "Všechny ukazatele ve hrách vypadají stejně a jsou lépe čitelné",
+  "Trh a čištění zrcadla běží plynuleji"
  ],
  "program": {
   "v": 2,
