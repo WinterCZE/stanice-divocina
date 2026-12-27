@@ -1,17 +1,16 @@
 {
- "v": 9,
+ "v": 10,
  "obal": 2,
- "sha256": "3d767b5a8e50da46b926f1332e839057413f9c2c5a44f3d7e699cf6244a47b60",
+ "sha256": "38023f07c3bbc422648d9d02bd1af62726f2231dd7ecb261ab85d7a6fa9d8d77",
  "odkaz": "https://github.com/WinterCZE/stanice-divocina/releases/latest",
  "novinky": [
-  "Na výjezd dodávkou můžete jet ve dvou, druhý dostane pozvánku",
-  "Telefon zvoní oběma, vzkazy a plácnutí fungují zblízka",
-  "Brusné kolo: šlapeš na pedál a nakláníš ostří",
-  "25 úrovní s pomalejším postupem, písek se kope u vody, déšť zalévá pole",
-  "Povodeň: zvířata jsou v opravdové vodě a záchrana je těžší",
-  "Oblečení jde darovat, dát do truhly i položit na zem",
-  "Nový plot s brankou, pole, vor, plán stanice, pracovní stůl i mlýn u netopýrů",
-  "Opraveno: klávesa Esc už nezmenší okno, zebry se nevrací na začátek a další chyby z hlášení"
+  "Osm nových úkolů na výjezdech: kuna v autě, bobr pod hrází, sova ve stodole a další",
+  "Po dokončení příběhů zoo, přístavu a cirkusu vás zvou na očkování, kontroly a úklid",
+  "Výjezdy se střídají, stejné místo nepřijde dvakrát za sebou",
+  "Dvacet miniher má novou grafiku ve stylu údolí, třeba broušení, vor, žabky nebo sáňky",
+  "Překreslená přehrada, dálnice, statek, cirkus, zoo, silnice i Zlatá tlapa",
+  "Nad horskou chatou stojí obří hora se zasněženým vrcholem",
+  "Hezčí savana, džungle a sever, nové skály v horách"
  ],
  "program": {
   "v": 2,
