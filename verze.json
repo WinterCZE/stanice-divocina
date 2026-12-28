@@ -1,20 +1,166 @@
 {
- "v": 14,
+ "v": 15,
  "obal": 2,
- "sha256": "a1f5d01ee3a75e57f3045d002d71ab6d3553fd4d0a841f900bd49dd21263913b",
+ "sha256": "ebfd628b9e1ea426b566e18ec06eabe03eb74712b63dbca6a90df5587e66bb80",
+ "velikost": 3252099,
  "odkaz": "https://github.com/WinterCZE/stanice-divocina/releases/latest",
  "novinky": [
-  "Slavnosti jsou každý rok jiné: noví hosté, hry, výzdoba a ozdoby pro stanici",
-  "Čtyři nové akce: pálení čarodějnic, letní kino, drakiáda a masopust s maskami",
-  "Honička s pytláky lesem, pátrání po stopách a konec jejich party",
-  "Noc na stanici: občas vás něco vzbudí a musíte se jít podívat ven",
-  "Nezvaní hosté: mýval a norek, jejich stopy, odchyt a rozhodnutí, co s nimi",
-  "Péči o zvířata proplácí obec a potom kraj podle sazebníku, lidé posílají dary",
-  "Nový vor u řeky a překreslená auta",
-  "Štěpánův stan stojí na louce od začátku a dozvíte se, čí je"
+  "Seznam všech verzí a jejich změn: je na úvodní obrazovce a v Menu na stránce Hra",
+  "Po aktualizaci hra sama ukáže všechno, co přibylo od verze, která se hrála naposledy",
+  "Nabídka aktualizace je nakreslená ve hře, ukáže průběh stahování a vypíše i přeskočené verze"
+ ],
+ "historie": [
+  {
+   "v": 15,
+   "d": "2026-12-28",
+   "n": [
+    "Seznam všech verzí a jejich změn: je na úvodní obrazovce a v Menu na stránce Hra",
+    "Po aktualizaci hra sama ukáže všechno, co přibylo od verze, která se hrála naposledy",
+    "Nabídka aktualizace je nakreslená ve hře, ukáže průběh stahování a vypíše i přeskočené verze"
+   ]
+  },
+  {
+   "v": 14,
+   "d": "2026-12-28",
+   "n": [
+    "Slavnosti jsou každý rok jiné: noví hosté, hry, výzdoba a ozdoby pro stanici",
+    "Čtyři nové akce: pálení čarodějnic, letní kino, drakiáda a masopust s maskami",
+    "Honička s pytláky lesem, pátrání po stopách a konec jejich party",
+    "Noc na stanici: občas vás něco vzbudí a musíte se jít podívat ven",
+    "Nezvaní hosté: mýval a norek, jejich stopy, odchyt a rozhodnutí, co s nimi",
+    "Péči o zvířata proplácí obec a potom kraj podle sazebníku, lidé posílají dary",
+    "Nový vor u řeky a překreslená auta",
+    "Štěpánův stan stojí na louce od začátku a dozvíte se, čí je"
+   ]
+  },
+  {
+   "v": 13,
+   "d": "2026-12-27",
+   "n": [
+    "Želízka po lese: líčí je pytláci, dokud mají tábor. Kdo šlápne, uvízne a musí rychle mačkat E",
+    "Ve dvou můžete kamarádovi z želízka pomoct ven",
+    "Pozor na lesklý kov v listí. Při plížení želízko nesklapne a klackem ho zneškodníte",
+    "Nový tábor pytláků, klec, oka i Vítova bouda",
+    "Nové nory, hnízda, pelechy, bobří hrad a hráz, všechno i v zimní podobě",
+    "Hezčí krmelec, krmítko a ptačí budky",
+    "Oprava: past na myši už nezasekne úkol se želízky a jde nastražit i potom"
+   ]
+  },
+  {
+   "v": 12,
+   "d": "2026-12-27",
+   "n": [
+    "Zvířata mají osobnosti: chovají se podle povahy, spřátelí se spolu a některá si vás oblíbí",
+    "Těžce nemocná zvířata bojují o život. Nové místo: Mýtina za duhovým mostem s vlastní hudbou",
+    "Těžká rozhodnutí: lidé u stanice čekají na odpověď a následky přijdou až později",
+    "Klidné chvíle: posaďte se na hezkém místě a zvířata přijdou sama",
+    "Nová hra začíná pozvolna: každou novou věc vám ukáže člověk, který ji dělá",
+    "Ranní zpráva ukáže tři nejdůležitější věci, zbytek je pod tlačítkem",
+    "Ve dvou mají oba víc společného: scény, rady, ranní suroviny i narozeniny",
+    "Hra vás oslovuje podle postavy a prvního ježka jde vždy zvednout"
+   ]
+  },
+  {
+   "v": 11,
+   "d": "2026-12-27",
+   "n": [
+    "Hvězdárna a noční hry mají novou grafiku: zrcadlo, souhvězdí, kometa, padající hvězdy, uši rysa",
+    "Překreslené potápění, okénko u jezu, šití balonu a lis na květiny",
+    "Kapela, sobotní trh, sněhulák a předvádění pomůcky mají nové pozadí podle ročního období",
+    "Mlýn už není prázdný: mlýnský kámen, trámy, žebřík a pytle s moukou",
+    "Kolem malých místností je místo tmy vidět okolí",
+    "Všechny ukazatele ve hrách vypadají stejně a jsou lépe čitelné",
+    "Trh a čištění zrcadla běží plynuleji"
+   ]
+  },
+  {
+   "v": 10,
+   "d": "2026-12-27",
+   "n": [
+    "Osm nových úkolů na výjezdech: kuna v autě, bobr pod hrází, sova ve stodole a další",
+    "Po dokončení příběhů zoo, přístavu a cirkusu vás zvou na očkování, kontroly a úklid",
+    "Výjezdy se střídají, stejné místo nepřijde dvakrát za sebou",
+    "Dvacet miniher má novou grafiku ve stylu údolí, třeba broušení, vor, žabky nebo sáňky",
+    "Překreslená přehrada, dálnice, statek, cirkus, zoo, silnice i Zlatá tlapa",
+    "Nad horskou chatou stojí obří hora se zasněženým vrcholem",
+    "Hezčí savana, džungle a sever, nové skály v horách"
+   ]
+  },
+  {
+   "v": 9,
+   "d": "2026-12-26",
+   "n": [
+    "Na výjezd dodávkou můžete jet ve dvou, druhý dostane pozvánku",
+    "Telefon zvoní oběma, vzkazy a plácnutí fungují zblízka",
+    "Brusné kolo: šlapeš na pedál a nakláníš ostří",
+    "25 úrovní s pomalejším postupem, písek se kope u vody, déšť zalévá pole",
+    "Povodeň: zvířata jsou v opravdové vodě a záchrana je těžší",
+    "Oblečení jde darovat, dát do truhly i položit na zem",
+    "Nový plot s brankou, pole, vor, plán stanice, pracovní stůl i mlýn u netopýrů",
+    "Opraveno: klávesa Esc už nezmenší okno, zebry se nevrací na začátek a další chyby z hlášení"
+   ]
+  },
+  {
+   "v": 8,
+   "d": "2026-12-26",
+   "n": [
+    "Nový začátek hry: Jana klepe na dveře a první ježek je hned první úkol",
+    "Jižní hvozd je skoro dvakrát větší, s novými cestami, tůněmi a víc houbami",
+    "Vypuštěná zvířata si najdou domov v lese a některá odejdou do lesů za údolím",
+    "Čipy a čtečky: na mapě uvidíš, kudy zvířata chodí, a poznáš, když se některé odmlčí",
+    "Po příběhu s Vítem se ve hvozdu objeví tábory pytláků. Vystopuj je a rozeber",
+    "Zapomenutá ohniště: najdi je podle kouře dřív, než chytne les",
+    "Nové nemoci: blechy a podezření na vzteklinu"
+   ]
+  },
+  {
+   "v": 7,
+   "d": "2026-12-26",
+   "n": [
+    "Tlačítko „Něco je špatně“ v Menu, nebo klávesa F8: uloží obrázek, hru a popis chyby do jednoho souboru",
+    "V nastavení je jasněji napsané, kdy se zapne celá obrazovka"
+   ]
+  },
+  {
+   "v": 6,
+   "d": "2026-12-26",
+   "n": [
+    "Vesnice jde celá přestavět: domy ve dvou stupních, náves s kašnou a slavnost na konec",
+    "Nové rybaření: nahození, souboj s rybou, stíny na hladině a chytání dírou v ledu",
+    "Každá ryba je v batohu zvlášť, můžeš ji prodat, zkrmit, nebo pustit zpátky",
+    "Starý jez pod mlýnem: postav rybí přechod, počítej tah ryb a čekej na perlorodky",
+    "Akvárium na stanici, kde plavou ryby, které sám ulovíš",
+    "Od druhého roku je každý rok jiný: suchý, myší, hojný, mokrý, tuhá zima nebo mláďata",
+    "Kronika stanice, kmotři zvířat a velké cíle, které se staví po částech",
+    "Děti ve škole mluví o něčem jiném než venku a zvuky jsou vyrovnané"
+   ]
+  },
+  {
+   "v": 5,
+   "d": "2026-12-25",
+   "n": [
+    "U Havla i v Plánu jde sledovat materiál na stavbu, seznam je pak pořád vlevo",
+    "Po poli se dá šlapat a chodí na něj zvěř, plot ji zastaví",
+    "Zvíře z úkolu jde jen za tím, kdo úkol slíbil, a druhý hráč ho u něj vidí",
+    "Při návratu do hry přítele už nemusíš znovu vytvářet postavu",
+    "Na trhu vidí lidi oba hráči a každý může mít svůj stánek",
+    "Opravená cesta pod autem, auto má v zimě sníh a za mrazu jinovatku"
+   ]
+  },
+  {
+   "v": 4,
+   "d": "2026-12-25",
+   "n": [
+    "Každý hráč má svůj batoh, nářadí, dovednosti a přátele, společné jsou peníze a stanice",
+    "Věci jdou pustit na zem klávesou G nebo myší a může je sebrat kamarád",
+    "Každý má v domku svoji postel a ráno vidí přehled dne",
+    "Rady ukazují, kolik už máš nasbíráno, a nové věci se představí",
+    "Přikrčení je vidět, truhla už nikoho neuvězní, v menu jde hru ukončit"
+   ]
+  }
  ],
  "program": {
-  "v": 2,
-  "sha256": "d5cc2131e3afb08f040d9e31b51b0c2efcdaa7db7c5983ae1e6807ce1a342d77"
+  "v": 3,
+  "sha256": "0bf3cf3ce1e6fa59a3f1d5c11f75c10e7dbfcdd963c8184dfa0ee4921ac6bc36"
  }
 }
