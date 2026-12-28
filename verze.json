@@ -1,16 +1,17 @@
 {
- "v": 13,
+ "v": 14,
  "obal": 2,
- "sha256": "c46796035f2838d4cfeb6163594dd05d14fbfe414448079f2c23ddf2ad32ed00",
+ "sha256": "a1f5d01ee3a75e57f3045d002d71ab6d3553fd4d0a841f900bd49dd21263913b",
  "odkaz": "https://github.com/WinterCZE/stanice-divocina/releases/latest",
  "novinky": [
-  "Želízka po lese: líčí je pytláci, dokud mají tábor. Kdo šlápne, uvízne a musí rychle mačkat E",
-  "Ve dvou můžete kamarádovi z želízka pomoct ven",
-  "Pozor na lesklý kov v listí. Při plížení želízko nesklapne a klackem ho zneškodníte",
-  "Nový tábor pytláků, klec, oka i Vítova bouda",
-  "Nové nory, hnízda, pelechy, bobří hrad a hráz, všechno i v zimní podobě",
-  "Hezčí krmelec, krmítko a ptačí budky",
-  "Oprava: past na myši už nezasekne úkol se želízky a jde nastražit i potom"
+  "Slavnosti jsou každý rok jiné: noví hosté, hry, výzdoba a ozdoby pro stanici",
+  "Čtyři nové akce: pálení čarodějnic, letní kino, drakiáda a masopust s maskami",
+  "Honička s pytláky lesem, pátrání po stopách a konec jejich party",
+  "Noc na stanici: občas vás něco vzbudí a musíte se jít podívat ven",
+  "Nezvaní hosté: mýval a norek, jejich stopy, odchyt a rozhodnutí, co s nimi",
+  "Péči o zvířata proplácí obec a potom kraj podle sazebníku, lidé posílají dary",
+  "Nový vor u řeky a překreslená auta",
+  "Štěpánův stan stojí na louce od začátku a dozvíte se, čí je"
  ],
  "program": {
   "v": 2,
