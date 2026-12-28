@@ -1,17 +1,26 @@
 {
- "v": 19,
+ "v": 20,
  "obal": 2,
- "sha256": "67eb537b0126e7c143d1abae206378a37bc887da933f37099300414584cb056e",
- "velikost": 3372327,
+ "sha256": "64f737c9e7bb1794a9990dc6c9ef90fac8fc5f8d68f1b209851d103ff6942a12",
+ "velikost": 3374862,
  "odkaz": "https://github.com/WinterCZE/stanice-divocina/releases/latest",
  "novinky": [
-  "Pes má v domku vlastní pelíšek a venku dvě misky, na jídlo a na vodu",
-  "Psí bouda se dá zateplit a zvětšit. Když prší nebo mrzne, pes do ní zaleze a kouká ven",
-  "Do boudy si občas schová poklad. Klidně i věc, kterou zrovna někdo hledá",
-  "Pes se bojí hromu a uteče se schovat. Když si k němu sednete, uklidní se a časem se bát přestane",
-  "Za deštivých dnů teď někdy večer zahřmí"
+  "Nové houby se zapisují do atlasu: co to je, kdy a kde jste je našli a kolik druhů z dvanácti už máte",
+  "Sušené houby se konečně dají vyrobit u pracovního stolu. Jed ani hořkost ale sušením nezmizí",
+  "U pracovního stolu přibyly chybějící recepty na čtečku čipů, čipy pro zvířata a rukavice",
+  "Když hrajete ve dvou, je po špatné houbě zle jen tomu, kdo ji snědl"
  ],
  "historie": [
+  {
+   "v": 20,
+   "d": "2026-12-28",
+   "n": [
+    "Nové houby se zapisují do atlasu: co to je, kdy a kde jste je našli a kolik druhů z dvanácti už máte",
+    "Sušené houby se konečně dají vyrobit u pracovního stolu. Jed ani hořkost ale sušením nezmizí",
+    "U pracovního stolu přibyly chybějící recepty na čtečku čipů, čipy pro zvířata a rukavice",
+    "Když hrajete ve dvou, je po špatné houbě zle jen tomu, kdo ji snědl"
+   ]
+  },
   {
    "v": 19,
    "d": "2026-12-28",
@@ -144,19 +153,6 @@
     "Oblečení jde darovat, dát do truhly i položit na zem",
     "Nový plot s brankou, pole, vor, plán stanice, pracovní stůl i mlýn u netopýrů",
     "Opraveno: klávesa Esc už nezmenší okno, zebry se nevrací na začátek a další chyby z hlášení"
-   ]
-  },
-  {
-   "v": 8,
-   "d": "2026-12-26",
-   "n": [
-    "Nový začátek hry: Jana klepe na dveře a první ježek je hned první úkol",
-    "Jižní hvozd je skoro dvakrát větší, s novými cestami, tůněmi a víc houbami",
-    "Vypuštěná zvířata si najdou domov v lese a některá odejdou do lesů za údolím",
-    "Čipy a čtečky: na mapě uvidíš, kudy zvířata chodí, a poznáš, když se některé odmlčí",
-    "Po příběhu s Vítem se ve hvozdu objeví tábory pytláků. Vystopuj je a rozeber",
-    "Zapomenutá ohniště: najdi je podle kouře dřív, než chytne les",
-    "Nové nemoci: blechy a podezření na vzteklinu"
    ]
   }
  ],
