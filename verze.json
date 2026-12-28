@@ -1,13 +1,28 @@
 {
- "v": 18,
+ "v": 19,
  "obal": 2,
- "sha256": "50d76fd22b24ac2f3f0035441c9891a1103458f81ac93b29ca8ce0b81d250a8d",
- "velikost": 3357234,
+ "sha256": "67eb537b0126e7c143d1abae206378a37bc887da933f37099300414584cb056e",
+ "velikost": 3372327,
  "odkaz": "https://github.com/WinterCZE/stanice-divocina/releases/latest",
  "novinky": [
-  "Hra má nové jméno a logo: Wild Again. Vaše stanice, uložené hry i aktualizace zůstávají, jak jsou"
+  "Pes má v domku vlastní pelíšek a venku dvě misky, na jídlo a na vodu",
+  "Psí bouda se dá zateplit a zvětšit. Když prší nebo mrzne, pes do ní zaleze a kouká ven",
+  "Do boudy si občas schová poklad. Klidně i věc, kterou zrovna někdo hledá",
+  "Pes se bojí hromu a uteče se schovat. Když si k němu sednete, uklidní se a časem se bát přestane",
+  "Za deštivých dnů teď někdy večer zahřmí"
  ],
  "historie": [
+  {
+   "v": 19,
+   "d": "2026-12-28",
+   "n": [
+    "Pes má v domku vlastní pelíšek a venku dvě misky, na jídlo a na vodu",
+    "Psí bouda se dá zateplit a zvětšit. Když prší nebo mrzne, pes do ní zaleze a kouká ven",
+    "Do boudy si občas schová poklad. Klidně i věc, kterou zrovna někdo hledá",
+    "Pes se bojí hromu a uteče se schovat. Když si k němu sednete, uklidní se a časem se bát přestane",
+    "Za deštivých dnů teď někdy večer zahřmí"
+   ]
+  },
   {
    "v": 18,
    "d": "2026-12-28",
@@ -142,14 +157,6 @@
     "Po příběhu s Vítem se ve hvozdu objeví tábory pytláků. Vystopuj je a rozeber",
     "Zapomenutá ohniště: najdi je podle kouře dřív, než chytne les",
     "Nové nemoci: blechy a podezření na vzteklinu"
-   ]
-  },
-  {
-   "v": 7,
-   "d": "2026-12-26",
-   "n": [
-    "Tlačítko „Něco je špatně“ v Menu, nebo klávesa F8: uloží obrázek, hru a popis chyby do jednoho souboru",
-    "V nastavení je jasněji napsané, kdy se zapne celá obrazovka"
    ]
   }
  ],
