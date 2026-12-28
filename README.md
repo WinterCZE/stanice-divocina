@@ -1,4 +1,6 @@
-# Stanice Divočina
+# Wild Again
+
+*Dříve pod pracovním názvem Stanice Divočina.*
 
 Česká hra o záchranné stanici pro zvířata. Zachraňuj zraněná zvířata, stav stanici, seznam se s lidmi v údolí a hraj sám nebo s kamarády.
 

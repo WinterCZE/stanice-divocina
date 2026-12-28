@@ -1,18 +1,20 @@
 {
- "v": 17,
+ "v": 18,
  "obal": 2,
- "sha256": "660ce1541e9785757e8f3e50479d9ae64f35745c2c8a1f1f4e2db286c9d2c26b",
- "velikost": 3348699,
+ "sha256": "50d76fd22b24ac2f3f0035441c9891a1103458f81ac93b29ca8ce0b81d250a8d",
+ "velikost": 3357234,
  "odkaz": "https://github.com/WinterCZE/stanice-divocina/releases/latest",
  "novinky": [
-  "Pes se povely teprve učí. Co ještě neumí, je v kruhu šedé, a když to vyberete, začne trénink",
-  "Trénink je přímo ve hře: pochvalte ho ve správnou chvíli, nebo ho naučte zůstat na místě",
-  "Nový povel Najdi kamaráda dovede jednoho hráče k druhému",
-  "Sousedé ztrácejí věci a pes je na povel Přines najde",
-  "Na dvůr chodí večer kuna. Zaštěkání ji zažene nejlíp",
-  "Úkoly pro dva přímo na mapě: nosítka, svícení při ošetření, zvíře pod kládou a zvíře, které nikoho nepustí k sobě"
+  "Hra má nové jméno a logo: Wild Again. Vaše stanice, uložené hry i aktualizace zůstávají, jak jsou"
  ],
  "historie": [
+  {
+   "v": 18,
+   "d": "2026-12-28",
+   "n": [
+    "Hra má nové jméno a logo: Wild Again. Vaše stanice, uložené hry i aktualizace zůstávají, jak jsou"
+   ]
+  },
   {
    "v": 17,
    "d": "2026-12-28",
@@ -149,24 +151,10 @@
     "Tlačítko „Něco je špatně“ v Menu, nebo klávesa F8: uloží obrázek, hru a popis chyby do jednoho souboru",
     "V nastavení je jasněji napsané, kdy se zapne celá obrazovka"
    ]
-  },
-  {
-   "v": 6,
-   "d": "2026-12-26",
-   "n": [
-    "Vesnice jde celá přestavět: domy ve dvou stupních, náves s kašnou a slavnost na konec",
-    "Nové rybaření: nahození, souboj s rybou, stíny na hladině a chytání dírou v ledu",
-    "Každá ryba je v batohu zvlášť, můžeš ji prodat, zkrmit, nebo pustit zpátky",
-    "Starý jez pod mlýnem: postav rybí přechod, počítej tah ryb a čekej na perlorodky",
-    "Akvárium na stanici, kde plavou ryby, které sám ulovíš",
-    "Od druhého roku je každý rok jiný: suchý, myší, hojný, mokrý, tuhá zima nebo mláďata",
-    "Kronika stanice, kmotři zvířat a velké cíle, které se staví po částech",
-    "Děti ve škole mluví o něčem jiném než venku a zvuky jsou vyrovnané"
-   ]
   }
  ],
  "program": {
-  "v": 3,
-  "sha256": "0bf3cf3ce1e6fa59a3f1d5c11f75c10e7dbfcdd963c8184dfa0ee4921ac6bc36"
+  "v": 4,
+  "sha256": "8d887ee0eec037c843df1439f55860c90effe65589ca80d42384e939aea21e6c"
  }
 }
