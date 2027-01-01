@@ -1,20 +1,24 @@
 {
- "v": 23,
+ "v": 24,
  "obal": 2,
- "sha256": "0f4e73c322196f65bb7b1208b9d253e056d10841417535a804bb38a674d7c600",
- "velikost": 3494696,
+ "sha256": "accfb1b1d498878630060b14c14eb78a4b8ba3503b66afd559cb6cbb4b44af9d",
+ "velikost": 3495497,
  "odkaz": "https://github.com/WinterCZE/stanice-divocina/releases/latest",
  "novinky": [
-  "Tlapky: hra má vlastní měnu a novou minci s tlapkou. Ceny i úspory zůstávají stejné",
-  "Na kteroukoli surovinu klikněte a uvidíte, kde ji najít, z čeho ji vyrobit, kdo ji prodává a kudy k ní",
-  "Nové rady pro začátek: krumpáč, prkna, kompas a sledování misí. Chybějící materiál vždycky napíše, kde ho vzít",
-  "Kompas vedle hodin i na mapě. Barevné kuličky ukazují směr k cílům",
-  "V Deníku jde připnout i příběhy sousedů",
-  "Velikost textu: Menu, Hra, Obraz. Tři velikosti, každý počítač si pamatuje svou",
-  "Kočka v pelechu dýchá, zívá, myje se a přede. V zařizování domku si vyberete ze šesti barev",
-  "Nové kované lampy u cest a opravená ikona krmiva u zvířete, které už je nakrmené"
+  "Kompas je venku vidět pořád, ať máte úkol, nebo ne. Schová se jen v budovách a v podzemí",
+  "Po první lekci rybaření s Aloisem už hra neuvízne v jeho domku. Stejně opravené jsou i první lekce s Anežkou a cesta do hvozdu s Borkem",
+  "Kdo v domku uvízl, toho hra po načtení sama vrátí ven. O nic nepřijde"
  ],
  "historie": [
+  {
+   "v": 24,
+   "d": "2027-01-01",
+   "n": [
+    "Kompas je venku vidět pořád, ať máte úkol, nebo ne. Schová se jen v budovách a v podzemí",
+    "Po první lekci rybaření s Aloisem už hra neuvízne v jeho domku. Stejně opravené jsou i první lekce s Anežkou a cesta do hvozdu s Borkem",
+    "Kdo v domku uvízl, toho hra po načtení sama vrátí ven. O nic nepřijde"
+   ]
+  },
   {
    "v": 23,
    "d": "2027-01-01",
@@ -145,20 +149,6 @@
     "Nové nory, hnízda, pelechy, bobří hrad a hráz, všechno i v zimní podobě",
     "Hezčí krmelec, krmítko a ptačí budky",
     "Oprava: past na myši už nezasekne úkol se želízky a jde nastražit i potom"
-   ]
-  },
-  {
-   "v": 12,
-   "d": "2026-12-27",
-   "n": [
-    "Zvířata mají osobnosti: chovají se podle povahy, spřátelí se spolu a některá si vás oblíbí",
-    "Těžce nemocná zvířata bojují o život. Nové místo: Mýtina za duhovým mostem s vlastní hudbou",
-    "Těžká rozhodnutí: lidé u stanice čekají na odpověď a následky přijdou až později",
-    "Klidné chvíle: posaďte se na hezkém místě a zvířata přijdou sama",
-    "Nová hra začíná pozvolna: každou novou věc vám ukáže člověk, který ji dělá",
-    "Ranní zpráva ukáže tři nejdůležitější věci, zbytek je pod tlačítkem",
-    "Ve dvou mají oba víc společného: scény, rady, ranní suroviny i narozeniny",
-    "Hra vás oslovuje podle postavy a prvního ježka jde vždy zvednout"
    ]
   }
  ],
