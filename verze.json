@@ -1,15 +1,34 @@
 {
- "v": 24,
+ "v": 25,
  "obal": 2,
- "sha256": "accfb1b1d498878630060b14c14eb78a4b8ba3503b66afd559cb6cbb4b44af9d",
- "velikost": 3495497,
+ "sha256": "5860f107ef7217ff6010739458cc7bb335ea60cea9268e5b824d192935a58380",
+ "velikost": 3538110,
  "odkaz": "https://github.com/WinterCZE/stanice-divocina/releases/latest",
  "novinky": [
-  "Kompas je venku vidět pořád, ať máte úkol, nebo ne. Schová se jen v budovách a v podzemí",
-  "Po první lekci rybaření s Aloisem už hra neuvízne v jeho domku. Stejně opravené jsou i první lekce s Anežkou a cesta do hvozdu s Borkem",
-  "Kdo v domku uvízl, toho hra po načtení sama vrátí ven. O nic nepřijde"
+  "Ve dvou: vrány na úrodě vidíte a zaženete oba. Trénink, telefon ani jiné okno už nezruší příběh druhého hráče, připojíte se, až skončíte",
+  "Hraní v kapele zase poslouchá šipky a pasti na myši jdou položit kamkoli v domku i ve sklepě",
+  "Velikosti všech zvířat sedí mezi sebou i k postavám. Pes má novou chůzi",
+  "Pelíšek pro mláďata stojí ve výběhu na svém místě, zvíře ho už netahá za sebou a novorozená v něm zůstávají",
+  "Nově nakreslená hranice i její oheň, baterka s kuželem světla, výběh mývalů, stopy rysa a jelena. Ohořelý strom dává uhlí",
+  "Postavené lampy, květiny, úly a stroje mají nový vzhled. Mokřad má lekníny a tůňky, ostrov s majákem mušle",
+  "Oprava mostu do mokřadu stojí víc materiálu a okno napíše, kde ho vzít",
+  "Opravené stíny, popelnice, kterou šlo projít, a zelená fajfka u nástěnky, když je vše připravené na bouřku"
  ],
  "historie": [
+  {
+   "v": 25,
+   "d": "2027-01-02",
+   "n": [
+    "Ve dvou: vrány na úrodě vidíte a zaženete oba. Trénink, telefon ani jiné okno už nezruší příběh druhého hráče, připojíte se, až skončíte",
+    "Hraní v kapele zase poslouchá šipky a pasti na myši jdou položit kamkoli v domku i ve sklepě",
+    "Velikosti všech zvířat sedí mezi sebou i k postavám. Pes má novou chůzi",
+    "Pelíšek pro mláďata stojí ve výběhu na svém místě, zvíře ho už netahá za sebou a novorozená v něm zůstávají",
+    "Nově nakreslená hranice i její oheň, baterka s kuželem světla, výběh mývalů, stopy rysa a jelena. Ohořelý strom dává uhlí",
+    "Postavené lampy, květiny, úly a stroje mají nový vzhled. Mokřad má lekníny a tůňky, ostrov s majákem mušle",
+    "Oprava mostu do mokřadu stojí víc materiálu a okno napíše, kde ho vzít",
+    "Opravené stíny, popelnice, kterou šlo projít, a zelená fajfka u nástěnky, když je vše připravené na bouřku"
+   ]
+  },
   {
    "v": 24,
    "d": "2027-01-01",
@@ -136,19 +155,6 @@
     "Péči o zvířata proplácí obec a potom kraj podle sazebníku, lidé posílají dary",
     "Nový vor u řeky a překreslená auta",
     "Štěpánův stan stojí na louce od začátku a dozvíte se, čí je"
-   ]
-  },
-  {
-   "v": 13,
-   "d": "2026-12-27",
-   "n": [
-    "Želízka po lese: líčí je pytláci, dokud mají tábor. Kdo šlápne, uvízne a musí rychle mačkat E",
-    "Ve dvou můžete kamarádovi z želízka pomoct ven",
-    "Pozor na lesklý kov v listí. Při plížení želízko nesklapne a klackem ho zneškodníte",
-    "Nový tábor pytláků, klec, oka i Vítova bouda",
-    "Nové nory, hnízda, pelechy, bobří hrad a hráz, všechno i v zimní podobě",
-    "Hezčí krmelec, krmítko a ptačí budky",
-    "Oprava: past na myši už nezasekne úkol se želízky a jde nastražit i potom"
    ]
   }
  ],
