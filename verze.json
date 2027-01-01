@@ -1,20 +1,34 @@
 {
- "v": 22,
+ "v": 23,
  "obal": 2,
- "sha256": "6ea901ca8bca792d6ae041bdeec0e4430a5bf6f4ed4a207a0c45af86d708b335",
- "velikost": 3465909,
+ "sha256": "0f4e73c322196f65bb7b1208b9d253e056d10841417535a804bb38a674d7c600",
+ "velikost": 3494696,
  "odkaz": "https://github.com/WinterCZE/stanice-divocina/releases/latest",
  "novinky": [
-  "Nad věcmi je vidět klávesa nebo tlačítko ovladače s animací: stisknout, mačkat, držet. U sbírání a kácení se ukáže třikrát a pak zmizí",
-  "Cesta do divočiny a zpátky má film s letadlem a terénním autem. Kdo zůstane na stanici, vidí dodávku odjíždět i přijíždět",
-  "V safari má plížení smysl: kroky jsou slyšet z dálky a tři hvězdy dostane jen ten, kdo se připlíží",
-  "Při rozhovoru se svět nezastaví. A odpovědi už neprozrazují, která je správná",
-  "Zvířata doběhnou až do pelechu, neblikají při chůzi a pes ve spánku dýchá",
-  "Nově nakreslené mosty, mola, tůňky, stavby, auto do divočiny, dědův stánek a spousta drobností",
-  "Všechny ukazatele ve hře vypadají stejně",
-  "Lampy stojí u cest tam, kde mají, a na mostech svítí lucerničky"
+  "Tlapky: hra má vlastní měnu a novou minci s tlapkou. Ceny i úspory zůstávají stejné",
+  "Na kteroukoli surovinu klikněte a uvidíte, kde ji najít, z čeho ji vyrobit, kdo ji prodává a kudy k ní",
+  "Nové rady pro začátek: krumpáč, prkna, kompas a sledování misí. Chybějící materiál vždycky napíše, kde ho vzít",
+  "Kompas vedle hodin i na mapě. Barevné kuličky ukazují směr k cílům",
+  "V Deníku jde připnout i příběhy sousedů",
+  "Velikost textu: Menu, Hra, Obraz. Tři velikosti, každý počítač si pamatuje svou",
+  "Kočka v pelechu dýchá, zívá, myje se a přede. V zařizování domku si vyberete ze šesti barev",
+  "Nové kované lampy u cest a opravená ikona krmiva u zvířete, které už je nakrmené"
  ],
  "historie": [
+  {
+   "v": 23,
+   "d": "2027-01-01",
+   "n": [
+    "Tlapky: hra má vlastní měnu a novou minci s tlapkou. Ceny i úspory zůstávají stejné",
+    "Na kteroukoli surovinu klikněte a uvidíte, kde ji najít, z čeho ji vyrobit, kdo ji prodává a kudy k ní",
+    "Nové rady pro začátek: krumpáč, prkna, kompas a sledování misí. Chybějící materiál vždycky napíše, kde ho vzít",
+    "Kompas vedle hodin i na mapě. Barevné kuličky ukazují směr k cílům",
+    "V Deníku jde připnout i příběhy sousedů",
+    "Velikost textu: Menu, Hra, Obraz. Tři velikosti, každý počítač si pamatuje svou",
+    "Kočka v pelechu dýchá, zívá, myje se a přede. V zařizování domku si vyberete ze šesti barev",
+    "Nové kované lampy u cest a opravená ikona krmiva u zvířete, které už je nakrmené"
+   ]
+  },
   {
    "v": 22,
    "d": "2027-01-01",
@@ -145,19 +159,6 @@
     "Ranní zpráva ukáže tři nejdůležitější věci, zbytek je pod tlačítkem",
     "Ve dvou mají oba víc společného: scény, rady, ranní suroviny i narozeniny",
     "Hra vás oslovuje podle postavy a prvního ježka jde vždy zvednout"
-   ]
-  },
-  {
-   "v": 11,
-   "d": "2026-12-27",
-   "n": [
-    "Hvězdárna a noční hry mají novou grafiku: zrcadlo, souhvězdí, kometa, padající hvězdy, uši rysa",
-    "Překreslené potápění, okénko u jezu, šití balonu a lis na květiny",
-    "Kapela, sobotní trh, sněhulák a předvádění pomůcky mají nové pozadí podle ročního období",
-    "Mlýn už není prázdný: mlýnský kámen, trámy, žebřík a pytle s moukou",
-    "Kolem malých místností je místo tmy vidět okolí",
-    "Všechny ukazatele ve hrách vypadají stejně a jsou lépe čitelné",
-    "Trh a čištění zrcadla běží plynuleji"
    ]
   }
  ],
