@@ -1,20 +1,34 @@
 {
- "v": 21,
+ "v": 22,
  "obal": 2,
- "sha256": "58fb16ee1a034d9ba78da66af254fbacea8c03fec83a082219dbc55022cd4807",
- "velikost": 3429729,
+ "sha256": "6ea901ca8bca792d6ae041bdeec0e4430a5bf6f4ed4a207a0c45af86d708b335",
+ "velikost": 3465909,
  "odkaz": "https://github.com/WinterCZE/stanice-divocina/releases/latest",
  "novinky": [
-  "Oprava po poslední verzi: budovy už neblikají, postava nemizí a album fotek zůstane, jak má",
-  "Osiřelému mláděti teď můžete najít náhradní mámu. Zabalte ho do její deky a pomalu je seznamte",
-  "Na stanici se rodí mláďata: vystelte hnízdo a v noci buďte u toho. Domů pak odejde celá rodina",
-  "Jedenáct nových druhů k záchraně: los, zubr, zmije, rosnička, čolek, skokan, slepýš, sojka, datel, rorýs a hranostaj",
-  "Stromy, lidé i zvířata mají opravdové stíny. Mění se podle slunce, počasí a ročního období",
-  "Menu Hra je rozdělené do záložek a dá se z něj vrátit do hlavního menu nebo hru znovu načíst",
-  "Studánka má při čištění nový obraz a mapa se otevírá přes celé okno bez okrajů",
-  "Hra běží už jen ve svém programu"
+  "Nad věcmi je vidět klávesa nebo tlačítko ovladače s animací: stisknout, mačkat, držet. U sbírání a kácení se ukáže třikrát a pak zmizí",
+  "Cesta do divočiny a zpátky má film s letadlem a terénním autem. Kdo zůstane na stanici, vidí dodávku odjíždět i přijíždět",
+  "V safari má plížení smysl: kroky jsou slyšet z dálky a tři hvězdy dostane jen ten, kdo se připlíží",
+  "Při rozhovoru se svět nezastaví. A odpovědi už neprozrazují, která je správná",
+  "Zvířata doběhnou až do pelechu, neblikají při chůzi a pes ve spánku dýchá",
+  "Nově nakreslené mosty, mola, tůňky, stavby, auto do divočiny, dědův stánek a spousta drobností",
+  "Všechny ukazatele ve hře vypadají stejně",
+  "Lampy stojí u cest tam, kde mají, a na mostech svítí lucerničky"
  ],
  "historie": [
+  {
+   "v": 22,
+   "d": "2027-01-01",
+   "n": [
+    "Nad věcmi je vidět klávesa nebo tlačítko ovladače s animací: stisknout, mačkat, držet. U sbírání a kácení se ukáže třikrát a pak zmizí",
+    "Cesta do divočiny a zpátky má film s letadlem a terénním autem. Kdo zůstane na stanici, vidí dodávku odjíždět i přijíždět",
+    "V safari má plížení smysl: kroky jsou slyšet z dálky a tři hvězdy dostane jen ten, kdo se připlíží",
+    "Při rozhovoru se svět nezastaví. A odpovědi už neprozrazují, která je správná",
+    "Zvířata doběhnou až do pelechu, neblikají při chůzi a pes ve spánku dýchá",
+    "Nově nakreslené mosty, mola, tůňky, stavby, auto do divočiny, dědův stánek a spousta drobností",
+    "Všechny ukazatele ve hře vypadají stejně",
+    "Lampy stojí u cest tam, kde mají, a na mostech svítí lucerničky"
+   ]
+  },
   {
    "v": 21,
    "d": "2026-12-31",
@@ -144,19 +158,6 @@
     "Kolem malých místností je místo tmy vidět okolí",
     "Všechny ukazatele ve hrách vypadají stejně a jsou lépe čitelné",
     "Trh a čištění zrcadla běží plynuleji"
-   ]
-  },
-  {
-   "v": 10,
-   "d": "2026-12-27",
-   "n": [
-    "Osm nových úkolů na výjezdech: kuna v autě, bobr pod hrází, sova ve stodole a další",
-    "Po dokončení příběhů zoo, přístavu a cirkusu vás zvou na očkování, kontroly a úklid",
-    "Výjezdy se střídají, stejné místo nepřijde dvakrát za sebou",
-    "Dvacet miniher má novou grafiku ve stylu údolí, třeba broušení, vor, žabky nebo sáňky",
-    "Překreslená přehrada, dálnice, statek, cirkus, zoo, silnice i Zlatá tlapa",
-    "Nad horskou chatou stojí obří hora se zasněženým vrcholem",
-    "Hezčí savana, džungle a sever, nové skály v horách"
    ]
   }
  ],
