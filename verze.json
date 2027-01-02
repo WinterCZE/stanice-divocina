@@ -1,14 +1,34 @@
 {
- "v": 28,
+ "v": 29,
  "obal": 2,
- "sha256": "3f5cce2581fd09797653cd353d5328f5c85db3d0b5d0cc4736b53ae9b62bf060",
- "velikost": 3631876,
+ "sha256": "bec6a79197b5359894fdd874b467e620deb82e954806f8a66305f9c7f241fa5d",
+ "velikost": 3689980,
  "odkaz": "https://github.com/WinterCZE/stanice-divocina/releases/latest",
  "novinky": [
-  "Pes u cesty před stanicí se v nové hře objeví už od 6. dne. Kvůli chybě dřív přicházel až kolem 20. dne",
-  "Kdo ho v rozehrané hře ještě nepotkal, toho čeká hned příští klidné ráno"
+  "Starý mlýn je práce na celý rok: větší opravy a sýpka se čtyřmi policemi, každá na jedno období",
+  "Nové věci, které jdou sehnat jen jednou za rok: dubová kůra, sláma, zimní dřevo a led",
+  "Příběh údolí má nový velký závěr a v něm se vrátí všechno, co opravíš a koho zachráníš",
+  "V Deníku je nová karta Co tě čeká, rady pokračují i po dvou týdnech a občas ji připomene lístek v rohu",
+  "Starostka Vlasta sama ukáže, kde se přispívá na opravu vesnice",
+  "Nahoře u data je vidět i rok",
+  "Úkol s první úrodou ukazuje, co ještě chybí a kdy bude zralo",
+  "Věc při pokládání vidíš celou u kurzoru a na nábytek se dá kdykoli posadit"
  ],
  "historie": [
+  {
+   "v": 29,
+   "d": "2027-01-02",
+   "n": [
+    "Starý mlýn je práce na celý rok: větší opravy a sýpka se čtyřmi policemi, každá na jedno období",
+    "Nové věci, které jdou sehnat jen jednou za rok: dubová kůra, sláma, zimní dřevo a led",
+    "Příběh údolí má nový velký závěr a v něm se vrátí všechno, co opravíš a koho zachráníš",
+    "V Deníku je nová karta Co tě čeká, rady pokračují i po dvou týdnech a občas ji připomene lístek v rohu",
+    "Starostka Vlasta sama ukáže, kde se přispívá na opravu vesnice",
+    "Nahoře u data je vidět i rok",
+    "Úkol s první úrodou ukazuje, co ještě chybí a kdy bude zralo",
+    "Věc při pokládání vidíš celou u kurzoru a na nábytek se dá kdykoli posadit"
+   ]
+  },
   {
    "v": 28,
    "d": "2027-01-02",
@@ -134,18 +154,6 @@
    "d": "2026-12-28",
    "n": [
     "Hra má nové jméno a logo: Wild Again. Vaše stanice, uložené hry i aktualizace zůstávají, jak jsou"
-   ]
-  },
-  {
-   "v": 17,
-   "d": "2026-12-28",
-   "n": [
-    "Pes se povely teprve učí. Co ještě neumí, je v kruhu šedé, a když to vyberete, začne trénink",
-    "Trénink je přímo ve hře: pochvalte ho ve správnou chvíli, nebo ho naučte zůstat na místě",
-    "Nový povel Najdi kamaráda dovede jednoho hráče k druhému",
-    "Sousedé ztrácejí věci a pes je na povel Přines najde",
-    "Na dvůr chodí večer kuna. Zaštěkání ji zažene nejlíp",
-    "Úkoly pro dva přímo na mapě: nosítka, svícení při ošetření, zvíře pod kládou a zvíře, které nikoho nepustí k sobě"
    ]
   }
  ],
