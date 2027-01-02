@@ -1,18 +1,34 @@
 {
- "v": 26,
+ "v": 27,
  "obal": 2,
- "sha256": "d718b6382f966e949ef215cf97c8815f46ebc3545f2c19473101ebe3f71c1627",
- "velikost": 3576627,
+ "sha256": "052115171fd86cf4b82a5fe63ec9455cbe7efcc3e2f51e21f2c3b11b475fc0af",
+ "velikost": 3631718,
  "odkaz": "https://github.com/WinterCZE/stanice-divocina/releases/latest",
  "novinky": [
-  "Pes je při chůzi dolů vidět zepředu a při chůzi nahoru zezadu, i s mávajícím ocáskem",
-  "Stejně se otáčejí všechna zvířata: ve výbězích, v přírodě i na dalekých výpravách. Mláďata taky",
-  "Hadi, ještěrky, mlok a čolek lezou nahoru a dolů nakreslení shora",
-  "Slepice, kozy a ovce na dvorku i na samotě mají pohled zepředu a zezadu",
-  "Květnatá louka, tůň, břeh, stráň a sad: zvířata, která se vrátila, mají správnou velikost vedle postavy",
-  "Slepice a kozy na samotě jsou menší, slepice na dvorku taky"
+  "Záchranné výjezdy jsou předělané: sova opravdu sedí v komíně, srna je ve vodě, ježek v síti a jelen v drátech. Místo mačkání má každý vlastní úkon",
+  "Tři nové výjezdy: kachňata v kanálu, netopýr ve škole a veverka v Karlově krámu",
+  "Záchrana ve dvou: jeden pracuje, druhý vedle něj uklidňuje zvíře nebo zabírá s ním",
+  "Zvířata z výjezdů se po vypuštění vracejí ukázat a lidé ve vesnici o nich mluví",
+  "Výjezdy dodávkou: led se řeže pilkou, poklop se páčí a vlasec se stříhá",
+  "Král hvozdu je teď opravdový přízrak ze stříbra a zlata. Zmizel i obří jelen u vysílací věže",
+  "Vlastní kurzory ve stylu hry a čitelný otazník u surovin",
+  "Hezčí oči a zobáky ptáků i drobných zvířat zepředu, nový kámen na sezení v horách a další opravy"
  ],
  "historie": [
+  {
+   "v": 27,
+   "d": "2027-01-02",
+   "n": [
+    "Záchranné výjezdy jsou předělané: sova opravdu sedí v komíně, srna je ve vodě, ježek v síti a jelen v drátech. Místo mačkání má každý vlastní úkon",
+    "Tři nové výjezdy: kachňata v kanálu, netopýr ve škole a veverka v Karlově krámu",
+    "Záchrana ve dvou: jeden pracuje, druhý vedle něj uklidňuje zvíře nebo zabírá s ním",
+    "Zvířata z výjezdů se po vypuštění vracejí ukázat a lidé ve vesnici o nich mluví",
+    "Výjezdy dodávkou: led se řeže pilkou, poklop se páčí a vlasec se stříhá",
+    "Král hvozdu je teď opravdový přízrak ze stříbra a zlata. Zmizel i obří jelen u vysílací věže",
+    "Vlastní kurzory ve stylu hry a čitelný otazník u surovin",
+    "Hezčí oči a zobáky ptáků i drobných zvířat zepředu, nový kámen na sezení v horách a další opravy"
+   ]
+  },
   {
    "v": 26,
    "d": "2027-01-02",
@@ -142,15 +158,6 @@
     "Zvířata, která jste pustili, přijdou ukázat mladé a jednomu z nich dáte jméno",
     "Známé zvíře vás dovede k mláděti v nouzi, ke schované zásobě nebo večer domů",
     "Když uvíznete v želízku, může přiběhnout někdo, koho jste kdysi zachránili"
-   ]
-  },
-  {
-   "v": 15,
-   "d": "2026-12-28",
-   "n": [
-    "Seznam všech verzí a jejich změn: je na úvodní obrazovce a v Menu na stránce Hra",
-    "Po aktualizaci hra sama ukáže všechno, co přibylo od verze, která se hrála naposledy",
-    "Nabídka aktualizace je nakreslená ve hře, ukáže průběh stahování a vypíše i přeskočené verze"
    ]
   }
  ],
