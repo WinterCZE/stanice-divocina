@@ -1,20 +1,22 @@
 {
- "v": 27,
+ "v": 28,
  "obal": 2,
- "sha256": "052115171fd86cf4b82a5fe63ec9455cbe7efcc3e2f51e21f2c3b11b475fc0af",
- "velikost": 3631718,
+ "sha256": "3f5cce2581fd09797653cd353d5328f5c85db3d0b5d0cc4736b53ae9b62bf060",
+ "velikost": 3631876,
  "odkaz": "https://github.com/WinterCZE/stanice-divocina/releases/latest",
  "novinky": [
-  "Záchranné výjezdy jsou předělané: sova opravdu sedí v komíně, srna je ve vodě, ježek v síti a jelen v drátech. Místo mačkání má každý vlastní úkon",
-  "Tři nové výjezdy: kachňata v kanálu, netopýr ve škole a veverka v Karlově krámu",
-  "Záchrana ve dvou: jeden pracuje, druhý vedle něj uklidňuje zvíře nebo zabírá s ním",
-  "Zvířata z výjezdů se po vypuštění vracejí ukázat a lidé ve vesnici o nich mluví",
-  "Výjezdy dodávkou: led se řeže pilkou, poklop se páčí a vlasec se stříhá",
-  "Král hvozdu je teď opravdový přízrak ze stříbra a zlata. Zmizel i obří jelen u vysílací věže",
-  "Vlastní kurzory ve stylu hry a čitelný otazník u surovin",
-  "Hezčí oči a zobáky ptáků i drobných zvířat zepředu, nový kámen na sezení v horách a další opravy"
+  "Pes u cesty před stanicí se v nové hře objeví už od 6. dne. Kvůli chybě dřív přicházel až kolem 20. dne",
+  "Kdo ho v rozehrané hře ještě nepotkal, toho čeká hned příští klidné ráno"
  ],
  "historie": [
+  {
+   "v": 28,
+   "d": "2027-01-02",
+   "n": [
+    "Pes u cesty před stanicí se v nové hře objeví už od 6. dne. Kvůli chybě dřív přicházel až kolem 20. dne",
+    "Kdo ho v rozehrané hře ještě nepotkal, toho čeká hned příští klidné ráno"
+   ]
+  },
   {
    "v": 27,
    "d": "2027-01-02",
@@ -144,20 +146,6 @@
     "Sousedé ztrácejí věci a pes je na povel Přines najde",
     "Na dvůr chodí večer kuna. Zaštěkání ji zažene nejlíp",
     "Úkoly pro dva přímo na mapě: nosítka, svícení při ošetření, zvíře pod kládou a zvíře, které nikoho nepustí k sobě"
-   ]
-  },
-  {
-   "v": 16,
-   "d": "2026-12-28",
-   "n": [
-    "Staniční pes: někdo ho nechal u cesty. Získejte si jeho důvěru, dejte mu jméno a už zůstane",
-    "Pes chodí s vámi, po čichu najde zraněné zvíře, varuje před želízky, nosí klacek a hlídá doma",
-    "Na psa můžete písknout (X) a kruhem s povely (R) mu říct, co má dělat. Na ovladači je to B, krátce nebo podržet",
-    "Hry na slavnostech mají nová pozadí a stejné ukazatele jako zbytek hry",
-    "Album společných chvil: hra sama vyfotí důležité okamžiky a každý k nim může připsat větu. Promítají se i v letním kině",
-    "Zvířata, která jste pustili, přijdou ukázat mladé a jednomu z nich dáte jméno",
-    "Známé zvíře vás dovede k mláděti v nouzi, ke schované zásobě nebo večer domů",
-    "Když uvíznete v želízku, může přiběhnout někdo, koho jste kdysi zachránili"
    ]
   }
  ],
