@@ -1,20 +1,30 @@
 {
- "v": 25,
+ "v": 26,
  "obal": 2,
- "sha256": "5860f107ef7217ff6010739458cc7bb335ea60cea9268e5b824d192935a58380",
- "velikost": 3538110,
+ "sha256": "d718b6382f966e949ef215cf97c8815f46ebc3545f2c19473101ebe3f71c1627",
+ "velikost": 3576627,
  "odkaz": "https://github.com/WinterCZE/stanice-divocina/releases/latest",
  "novinky": [
-  "Ve dvou: vrány na úrodě vidíte a zaženete oba. Trénink, telefon ani jiné okno už nezruší příběh druhého hráče, připojíte se, až skončíte",
-  "Hraní v kapele zase poslouchá šipky a pasti na myši jdou položit kamkoli v domku i ve sklepě",
-  "Velikosti všech zvířat sedí mezi sebou i k postavám. Pes má novou chůzi",
-  "Pelíšek pro mláďata stojí ve výběhu na svém místě, zvíře ho už netahá za sebou a novorozená v něm zůstávají",
-  "Nově nakreslená hranice i její oheň, baterka s kuželem světla, výběh mývalů, stopy rysa a jelena. Ohořelý strom dává uhlí",
-  "Postavené lampy, květiny, úly a stroje mají nový vzhled. Mokřad má lekníny a tůňky, ostrov s majákem mušle",
-  "Oprava mostu do mokřadu stojí víc materiálu a okno napíše, kde ho vzít",
-  "Opravené stíny, popelnice, kterou šlo projít, a zelená fajfka u nástěnky, když je vše připravené na bouřku"
+  "Pes je při chůzi dolů vidět zepředu a při chůzi nahoru zezadu, i s mávajícím ocáskem",
+  "Stejně se otáčejí všechna zvířata: ve výbězích, v přírodě i na dalekých výpravách. Mláďata taky",
+  "Hadi, ještěrky, mlok a čolek lezou nahoru a dolů nakreslení shora",
+  "Slepice, kozy a ovce na dvorku i na samotě mají pohled zepředu a zezadu",
+  "Květnatá louka, tůň, břeh, stráň a sad: zvířata, která se vrátila, mají správnou velikost vedle postavy",
+  "Slepice a kozy na samotě jsou menší, slepice na dvorku taky"
  ],
  "historie": [
+  {
+   "v": 26,
+   "d": "2027-01-02",
+   "n": [
+    "Pes je při chůzi dolů vidět zepředu a při chůzi nahoru zezadu, i s mávajícím ocáskem",
+    "Stejně se otáčejí všechna zvířata: ve výbězích, v přírodě i na dalekých výpravách. Mláďata taky",
+    "Hadi, ještěrky, mlok a čolek lezou nahoru a dolů nakreslení shora",
+    "Slepice, kozy a ovce na dvorku i na samotě mají pohled zepředu a zezadu",
+    "Květnatá louka, tůň, břeh, stráň a sad: zvířata, která se vrátila, mají správnou velikost vedle postavy",
+    "Slepice a kozy na samotě jsou menší, slepice na dvorku taky"
+   ]
+  },
   {
    "v": 25,
    "d": "2027-01-02",
@@ -141,20 +151,6 @@
     "Seznam všech verzí a jejich změn: je na úvodní obrazovce a v Menu na stránce Hra",
     "Po aktualizaci hra sama ukáže všechno, co přibylo od verze, která se hrála naposledy",
     "Nabídka aktualizace je nakreslená ve hře, ukáže průběh stahování a vypíše i přeskočené verze"
-   ]
-  },
-  {
-   "v": 14,
-   "d": "2026-12-28",
-   "n": [
-    "Slavnosti jsou každý rok jiné: noví hosté, hry, výzdoba a ozdoby pro stanici",
-    "Čtyři nové akce: pálení čarodějnic, letní kino, drakiáda a masopust s maskami",
-    "Honička s pytláky lesem, pátrání po stopách a konec jejich party",
-    "Noc na stanici: občas vás něco vzbudí a musíte se jít podívat ven",
-    "Nezvaní hosté: mýval a norek, jejich stopy, odchyt a rozhodnutí, co s nimi",
-    "Péči o zvířata proplácí obec a potom kraj podle sazebníku, lidé posílají dary",
-    "Nový vor u řeky a překreslená auta",
-    "Štěpánův stan stojí na louce od začátku a dozvíte se, čí je"
    ]
   }
  ],
